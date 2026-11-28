@@ -1,0 +1,17 @@
+{
+ "Q1861": {"cur":"฿","note":"BTS/MRT/ARL оплачиваются отдельно; тарифы на конец 2026 г.","default":{"type":"stations","table":[17,19,21,24,26,28,31,33,36,38,40,42,44]},
+   "groups":[
+     {"match":"Sukhumvit|Silom","group":"BTS","type":"stations","table":[17,25,28,32,35,40,43,47,47,47,47,52,57,62,65]},
+     {"match":"Gold","group":"Gold","type":"flat","price":17},
+     {"match":"Blue","group":"MRTB","type":"stations","table":[17,19,21,24,26,28,31,33,36,38,40,42,44]},
+     {"match":"Purple","group":"MRTP","type":"stations","table":[14,17,20,23,25,27,30,33,36,39,42]},
+     {"match":"Yellow|Pink","group":"MONO","type":"stations","table":[15,18,21,24,27,30,33,36,39,42,45]},
+     {"match":"Airport Rail","group":"ARL","type":"stations","table":[15,20,25,30,35,40,45]},
+     {"match":"People Mover","group":"APM","type":"flat","price":0}
+   ]},
+ "Q8684": {"cur":"₩","note":"Карта T-money, взрослый тариф","default":{"type":"seoul"}},
+ "Q649": {"cur":"₽","note":"По «Тройке»; банковской картой — 83 ₽","default":{"type":"flat","price":75},"single":true},
+ "Q656": {"cur":"₽","note":"Жетон / гостевой тариф","default":{"type":"flat","price":95},"single":true},
+ "Q406": {"cur":"₺","note":"Istanbulkart, полный тариф; пересадки дешевле","default":{"type":"flat","price":46.2},"single":true},
+ "Q1490": {"cur":"¥","note":"Tokyo Metro, разовый билет; Toei немного дороже","default":{"type":"km","table":[[6,180],[11,210],[19,260],[27,300],[999,330]]},"single":true}
+}
